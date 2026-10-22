@@ -52,7 +52,7 @@ const effectiveType = computed(() => (isPassword.value && showPassword.value ? '
         :required="required"
         :min="min"
         :step="step"
-        class="w-full rounded-[var(--radius-md)] border border-[var(--color-border)] bg-white px-3 py-2.5 text-base text-[var(--color-text)] outline-none focus:border-[var(--color-primary)]"
+        class="w-full rounded-[var(--radius-md)] border border-[var(--color-border)] bg-[var(--color-surface)] px-3 py-2.5 text-base text-[var(--color-text)] outline-none focus:border-[var(--color-primary)]"
         :class="{ 'pr-10': isPassword }"
         @input="
           $emit(

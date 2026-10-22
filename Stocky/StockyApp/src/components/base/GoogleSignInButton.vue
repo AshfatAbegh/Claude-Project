@@ -13,7 +13,7 @@ defineEmits(['click'])
   <button
     type="button"
     :disabled="disabled"
-    class="flex w-full items-center justify-center gap-2 rounded-[var(--radius-md)] border border-[var(--color-border)] bg-white px-4 py-2.5 text-sm font-medium text-[var(--color-text)] disabled:opacity-50"
+    class="flex w-full items-center justify-center gap-2 rounded-[var(--radius-md)] border border-[var(--color-border)] bg-[var(--color-surface)] px-4 py-2.5 text-sm font-medium text-[var(--color-text)] disabled:opacity-50"
     @click="$emit('click')"
   >
     <svg viewBox="0 0 48 48" class="h-5 w-5" aria-hidden="true">

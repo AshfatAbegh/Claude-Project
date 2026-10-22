@@ -136,7 +136,7 @@ async function handleConfirm() {
             :class="
               mealType === meal.id
                 ? 'border-[var(--color-primary)] bg-[var(--color-primary)] text-white'
-                : 'border-[var(--color-border)] bg-white'
+                : 'border-[var(--color-border)] bg-[var(--color-surface)]'
             "
             @click="mealType = meal.id"
           >

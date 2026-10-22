@@ -26,7 +26,7 @@ defineEmits(['update:modelValue'])
     <span class="relative block">
       <select
         :value="modelValue"
-        class="w-full appearance-none rounded-[var(--radius-md)] border border-[var(--color-border)] bg-white py-2.5 pr-10 pl-3 text-base text-[var(--color-text)] outline-none focus:border-[var(--color-primary)]"
+        class="w-full appearance-none rounded-[var(--radius-md)] border border-[var(--color-border)] bg-[var(--color-surface)] py-2.5 pr-10 pl-3 text-base text-[var(--color-text)] outline-none focus:border-[var(--color-primary)]"
         @change="$emit('update:modelValue', $event.target.value)"
       >
         <option v-for="option in options" :key="option.value" :value="option.value">

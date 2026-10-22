@@ -24,6 +24,21 @@
   --radius-lg: 0.75rem;
 }
 
+:root[data-theme='dark'] {
+  --color-primary: #22c55e;
+  --color-primary-dark: #16a34a;
+  --color-danger: #f87171;
+  --color-bg: #0f172a;
+  --color-surface: #1e293b;
+  --color-text: #f1f5f9;
+  --color-text-muted: #94a3b8;
+  --color-border: #334155;
+
+  --color-protein: #60a5fa;
+  --color-carbs: #fbbf24;
+  --color-fat: #f472b6;
+}
+
 * {
   box-sizing: border-box;
 }

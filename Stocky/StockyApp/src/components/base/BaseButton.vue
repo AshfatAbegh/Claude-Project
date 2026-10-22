@@ -23,7 +23,8 @@ defineEmits(['click'])
 
 const variantClasses = {
   primary: 'bg-[var(--color-primary)] text-white active:bg-[var(--color-primary-dark)]',
-  secondary: 'bg-white text-[var(--color-text)] border border-[var(--color-border)]',
+  secondary:
+    'bg-[var(--color-surface)] text-[var(--color-text)] border border-[var(--color-border)]',
   danger: 'bg-[var(--color-danger)] text-white',
   ghost: 'bg-transparent text-[var(--color-primary)]',
 }

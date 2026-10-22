@@ -74,8 +74,8 @@ function displayLabel(weeklyRateLb) {
         class="flex items-center justify-between rounded-[var(--radius-md)] border px-3 py-2 text-left text-sm"
         :class="
           modelValue === option.weeklyRateLb
-            ? 'border-[var(--color-primary)] bg-white'
-            : 'border-[var(--color-border)] bg-white'
+            ? 'border-[var(--color-primary)] bg-[var(--color-surface)]'
+            : 'border-[var(--color-border)] bg-[var(--color-surface)]'
         "
         @click="emit('update:modelValue', option.weeklyRateLb)"
       >

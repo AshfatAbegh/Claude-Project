@@ -13,6 +13,7 @@ import RateComparisonPanel from '@/components/onboarding/RateComparisonPanel.vue
 import WeightListItem from '@/components/weight/WeightListItem.vue'
 import { useAuthStore } from '@/stores/auth'
 import { useWeightStore } from '@/stores/weight'
+import { useThemeStore } from '@/stores/theme'
 import {
   ACTIVITY_LEVELS,
   calculateGoalCalories,
@@ -22,7 +23,14 @@ import { todayKey } from '@/utils/date'
 
 const authStore = useAuthStore()
 const weightStore = useWeightStore()
+const themeStore = useThemeStore()
 const router = useRouter()
+
+const themeOptions = [
+  { value: 'light', label: 'Light' },
+  { value: 'dark', label: 'Dark' },
+  { value: 'system', label: 'System' },
+]
 
 onMounted(() => {
   if (!weightStore.isLoaded) weightStore.fetchEntries()
@@ -151,6 +159,16 @@ function handleDeleteWeight(entry) {
 <template>
   <div class="mx-auto max-w-md p-4">
     <h1 class="mb-4 text-xl font-bold">Settings</h1>
+
+    <BaseCard class="mb-4">
+      <h2 class="mb-3 font-semibold">Appearance</h2>
+      <BaseSelect
+        :model-value="themeStore.mode"
+        label="Theme"
+        :options="themeOptions"
+        @update:model-value="themeStore.setMode"
+      />
+    </BaseCard>
 
     <BaseCard class="mb-4">
       <h2 class="mb-3 font-semibold">Current goal</h2>

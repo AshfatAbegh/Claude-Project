@@ -116,7 +116,7 @@ async function handleSubmit() {
 
       <div
         v-if="canCalculate"
-        class="rounded-[var(--radius-lg)] border border-[var(--color-primary)] bg-white p-3 text-center"
+        class="rounded-[var(--radius-lg)] border border-[var(--color-primary)] bg-[var(--color-surface)] p-3 text-center"
       >
         <p class="text-xs text-[var(--color-text-muted)]">Your daily calorie goal</p>
         <p class="text-3xl font-bold text-[var(--color-primary)]">{{ dailyCalorieGoal }}</p>

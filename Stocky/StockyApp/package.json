@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "format": "prettier --write --experimental-cli src/",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "test:e2e": "playwright test"
   },
   "dependencies": {
     "firebase": "^13.0.0",
@@ -18,10 +19,12 @@
     "vue-router": "^4.6.4"
   },
   "devDependencies": {
+    "@playwright/test": "^1.64.1",
     "@tailwindcss/postcss": "^4.3.3",
     "@vitejs/plugin-vue": "^6.0.8",
     "@vue/test-utils": "^2.5.1",
     "autoprefixer": "^10.6.1",
+    "dotenv": "^18.0.8",
     "jsdom": "^29.1.1",
     "postcss": "^8.5.31",
     "prettier": "3.9.6",
